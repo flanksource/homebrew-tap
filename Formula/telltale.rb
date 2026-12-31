@@ -2,28 +2,28 @@
 class Telltale < Formula
   desc "Trace JVMs, databases and HTTP, and keep secrets that nobody has alone"
   homepage "https://github.com/flanksource/telltale"
-  version "0.0.86"
+  version "0.0.87"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/flanksource/telltale/releases/download/v0.0.86/telltale_darwin_arm64.tar.gz"
-      sha256 "265cd55a8dcf828fd250bf2bf91d619207e0ecdcfbf0944d0e854f27cc742cd3"
+      url "https://github.com/flanksource/telltale/releases/download/v0.0.87/telltale_darwin_arm64.tar.gz"
+      sha256 "4ace2744412153c3c553c73e95cd7f400b62ab33db3362c7940bcabfb825b346"
     end
     on_intel do
-      url "https://github.com/flanksource/telltale/releases/download/v0.0.86/telltale_darwin_amd64.tar.gz"
-      sha256 "c4ea1bc264584418e0a9f048c82e78b3f426cc2e8944670c17e3f4d50626814b"
+      url "https://github.com/flanksource/telltale/releases/download/v0.0.87/telltale_darwin_amd64.tar.gz"
+      sha256 "854a1e0cbe933da1020b49b305944a30f0744e80bfddc5fa996fea1444f4e45c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flanksource/telltale/releases/download/v0.0.86/telltale_linux_arm64.tar.gz"
-      sha256 "79dab00fa0cb5d9872d4017f3b534dc596c46625ffa7498f97aa8e6a6a252a4a"
+      url "https://github.com/flanksource/telltale/releases/download/v0.0.87/telltale_linux_arm64.tar.gz"
+      sha256 "9b3d0cf7ea9d59affd693be2556a7e95032ba01b5058d6c3ca58f6407cd22bfd"
     end
     on_intel do
-      url "https://github.com/flanksource/telltale/releases/download/v0.0.86/telltale_linux_amd64.tar.gz"
-      sha256 "471e66bbdbd9da20e9fae1b0400a8f49f6f7f78b1ed66c38591a5dfcacc1715c"
+      url "https://github.com/flanksource/telltale/releases/download/v0.0.87/telltale_linux_amd64.tar.gz"
+      sha256 "168a3789476db8b527cbcc39eb2f7e8df5ae345ef5fd991a9742128257e1916c"
     end
   end
 
